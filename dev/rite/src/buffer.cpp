@@ -1,4 +1,4 @@
-#include "buffer.hpp"
+#include "../include/buffer.hpp"
 
 void TextBuffer::insert(char c) {
     text_.insert(cursor_, 1, c);
