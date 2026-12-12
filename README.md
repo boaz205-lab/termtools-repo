@@ -19,12 +19,10 @@ A growing collection of bash scripts for system administration, network recon, d
 ## Requirements
 
 - bash/fish/zsh
-
 - 'nc' (netcat) - used by network scripts
-
 - gcc/g++
-
 - curl, whois, dig
+- golang
 
 ---
 
