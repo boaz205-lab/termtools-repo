@@ -19,6 +19,7 @@ install.sh
 
 # Build directories
 /build/
+/dev/rite/build/
 /cmake-build-*/
 .vscode/
 bin/
